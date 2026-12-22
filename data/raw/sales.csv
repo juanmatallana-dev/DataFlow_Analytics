@@ -1,0 +1,11 @@
+sale_id,date,customer,city,product,quantity,unit_price
+1,2026-12-01,Carlos,Bogota,Arroz,5,2500
+2,2026-12-01,Ana,Medellin,Leche,3,4200
+3,2026-12-02,Luisa,Cali,Pan,10,1800
+4,2026-12-02,Carlos,Bogota,Leche,2,4200
+5,2026-12-03,Andres,Quito,Arroz,4,2500
+6,2026-12-03,Ana,Medellin,Pan,6,1800
+7,2026-12-04,Luisa,Cali,Arroz,3,2500
+8,2026-12-04,Carlos,Bogota,Pan,8,1800
+9,2026-12-05,Andres,Quito,Leche,5,4200
+10,2026-12-05,Ana,Medellin,Arroz,2,2500
